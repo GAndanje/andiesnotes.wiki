@@ -17,16 +17,18 @@
    - Understand filter for creating subsets of arrays. 
 ```javascript
 ['engineer', 'doctor', 'teacher'].filter((career) => career.startsWith('tea'))
-/** this code @returns {List} -->['teacher'] */ 
+/** this code @returns ['teacher'] */ 
 ```
    - Learn to use reduce for aggregating data in arrays.
    ```javascript
    ['engineer', 'doctor', 'teacher'].reduce((accumulator,career,idx,careers)=>{
-    console.log(`new_value_so_far: ${accumulator}`) //accumulator can be [],{} or any type. In this case its an empty list then we add items to it
+    //accumulator can be [],{} or any type. In this case its an empty list then we add items to it
+    console.log(`new_value_so_far: ${accumulator}`) 
     console.log(`current_career: ${current_career}`)
     console.log(`current_index: ${idx}`)
     console.log(`original_array: ${careers}`)
-    accumulator.push({idx:career})  /** @returns {[Object]} --> [{0:'engineer'},{1:'doctor'},{2:'teacher'}] */ 
+    accumulator.push({idx:career})  
+    /** @returns {[Object]} --> [{0:'engineer'},{1:'doctor'},{2:'teacher'}] */ 
    },[])
    ```
    - Be familiar with forEach for iterating through arrays.
@@ -37,7 +39,8 @@
    ```
    - Use find and findIndex for searching in arrays.
     ```javascript
-   ['engineer', 'doctor', 'teacher'].findIndex((career)=>career==='doctor') /** @returns {number} idx where career === doctor otherwise -1 */
+   ['engineer', 'doctor', 'teacher'].findIndex((career)=>career==='doctor') 
+   /** @returns {number} idx where career === doctor otherwise -1 */
    ```
 ### String Methods:
    - Explore and use common string methods like split, slice, indexOf, substr, etc.
