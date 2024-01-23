@@ -40,7 +40,7 @@ console.log(career)
    - Use find and findIndex for searching in arrays.
 ```javascript
 ['engineer', 'doctor', 'teacher'].findIndex((career)=>career==='doctor') 
-/** @returns {number} idx where career === doctor otherwise -1 */
+/** @returns {Number} idx where career === doctor otherwise -1 */
 ```
 ### String Methods:
    - Explore and use common string methods like split, slice, indexOf, substr, etc.
