@@ -6,14 +6,12 @@
    - Learn how to use the spread syntax for arrays and objects.
 ### Array Methods:
    - Master the use of map for transforming arrays.  
-<pre>
 ```javascript
 ['engineer', 'doctor', 'teacher'].map((career) => {
     // do something
     return career;
 })
 ```
-</pre>
    - Understand filter for creating subsets of arrays. 
    - Learn to use reduce for aggregating data in arrays.
    - Be familiar with forEach for iterating through arrays.
