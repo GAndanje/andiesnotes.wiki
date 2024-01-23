@@ -1,11 +1,11 @@
 Welcome to the andiesnotes wiki!
 This checklist should provide a comprehensive overview of JavaScript features and techniques commonly used in backend development with Node.js.
 
-1. Destructuring:
+# Destructuring:
    • Understand and use object and array destructuring.
-2. Spread Syntax:
+## Spread Syntax:
    • Learn how to use the spread syntax for arrays and objects.
-3. Array Methods:
+### Array Methods:
    • Master the use of map for transforming arrays.
 `[‘engineer’,’doctor’,’teacher’].map((career)=>{//do sth return career})`
    • Understand filter for creating subsets of arrays. 
