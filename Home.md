@@ -17,7 +17,7 @@
    - Understand filter for creating subsets of arrays. 
 ```javascript
 ['engineer', 'doctor', 'teacher'].filter((career) => career.startsWith('tea'))
-/** this code @returns ['teacher'] */
+/** this code @returns ['teacher'] */ 
 ```
    - Learn to use reduce for aggregating data in arrays.
    ```javascript
