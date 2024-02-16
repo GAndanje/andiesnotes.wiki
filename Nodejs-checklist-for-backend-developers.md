@@ -1,5 +1,3 @@
-# Node.js Core Modules Overview
-
 ## Crypto
 The `Crypto` module provides cryptographic functionality, including wrappers for OpenSSL's hash, HMAC, cipher, decipher, sign, and verify functions.
 
@@ -56,32 +54,32 @@ The `test` module facilitates the creation of JavaScript tests. This module is o
 ```javascript
 const test = require('node:test');
 ```
-# Readline
+## Readline
 
 The `readline` module provides an interface for reading data from a Readable stream (such as `process.stdin`) one line at a time.
 
-# Utilities
+## Utilities
 
 The `util` module supports the needs of Node.js internal APIs. Many of the utilities are useful for application and module developers as well. For example:
 ```javascript
 const jwtVerify = promisify(jwt.verify);
 ```
-# Worker Threads
+## Worker Threads
 
 The `worker_threads` module enables the use of threads that execute JavaScript in parallel. To access it:
 
-# Zlib
+## Zlib
 
 The `node:zlib` module provides compression functionality implemented using Gzip, Deflate/Inflate, and Brotli.
 
-# Process
+## Process
 
 The `process` object provides information about, and control over, the current Node.js process.
 
-# CommonJS Module
+## CommonJS Module
 
 CommonJS modules are the original way to package JavaScript code for Node.js. Node.js also supports the ECMAScript modules standard used by browsers and other JavaScript runtimes.
 
-# Modules: ECMAScript Modules
+## Modules: ECMAScript Modules
 
 ECMAScript modules are the official standard format to package JavaScript code for reuse. Modules are defined using a variety of import and export statements.
