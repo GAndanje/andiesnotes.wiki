@@ -55,7 +55,7 @@ The `Querystring` module provides utilities for parsing and formatting URL query
 The `test` module facilitates the creation of JavaScript tests. This module is only available under the `node:` scheme. To access it, use:
 ```javascript
 const test = require('node:test');
-
+```
 # Readline
 
 The `readline` module provides an interface for reading data from a Readable stream (such as `process.stdin`) one line at a time.
@@ -65,7 +65,7 @@ The `readline` module provides an interface for reading data from a Readable str
 The `util` module supports the needs of Node.js internal APIs. Many of the utilities are useful for application and module developers as well. For example:
 ```javascript
 const jwtVerify = promisify(jwt.verify);
-
+```
 # Worker Threads
 
 The `worker_threads` module enables the use of threads that execute JavaScript in parallel. To access it:
