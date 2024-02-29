@@ -1,5 +1,3 @@
-## MODEL-CONTROLLER-SERVICE ARCHITECTURE
-
 ## Project Structure
 
 ```
